@@ -1,0 +1,5 @@
+# Hyperliquid Spot Swap Dependencies
+hyperliquid-python-sdk>=0.8.0
+eth-account>=0.10.0
+python-dotenv>=1.0.0
+rich>=13.7.0
